@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Culinary Advent Calendar</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Gowun+Dodum&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="stars" id="stars"></div>
+    <div class="moon"></div>
+  </div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <main class="scene">
+    <header class="intro">
+      <h1 id="title"></h1>
+    </header>
+
+    <div class="house-wrap">
+      <div class="chimney" aria-hidden="true">
+        <span class="smoke s1"></span><span class="smoke s2"></span><span class="smoke s3"></span>
+      </div>
+      <div class="roof" aria-hidden="true">
+        <div class="roof-snow"></div>
+      </div>
+      <ul class="lights" id="lights" aria-hidden="true"></ul>
+      <section class="wall">
+        <div class="windows" id="windows" aria-label="Advent calendar windows"></div>
+        <div class="porch" aria-hidden="true">
+          <div class="wreath"></div>
+          <div class="front-door"><span class="knob"></span></div>
+        </div>
+      </section>
+      <div class="snowbank" aria-hidden="true"></div>
+      <div class="tree t1" aria-hidden="true"></div>
+      <div class="tree t2" aria-hidden="true"></div>
+      <div class="tree t3" aria-hidden="true"></div>
+    </div>
+
+    <footer class="progress">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <p id="progressText"></p>
+      <button class="pill-btn" id="favBtn" type="button">♥ My favourites</button>
+    </footer>
+  </main>
+
+  <!-- Recipe card -->
+  <dialog id="recipeDialog" class="card">
+    <button class="close" type="button" data-close aria-label="Close">×</button>
+    <div id="recipeContent"></div>
+  </dialog>
+
+  <!-- Favourites -->
+  <dialog id="favDialog" class="card">
+    <button class="close" type="button" data-close aria-label="Close">×</button>
+    <div id="favContent"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="recipes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
